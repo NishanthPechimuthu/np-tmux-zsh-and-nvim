@@ -36,4 +36,4 @@ Clean Catppuccin Mocha–inspired terminal configuration for **Zsh** and **Tmux*
    - `Ctrl+a K` — Change **prefix and keybindings** live and persist to `~/.tmux.conf`
    - `Ctrl+a R` (or double-click a tab in the bottom bar) — Rename a panel/window
 
-See [GUIDE-TMUX.md](file:///home/nishanth/GUIDE-TMUX.md) for the full tmux workflow and keybinding reference.
+See [GUIDE-TMUX.md](./GUIDE-TMUX.md) for the full tmux workflow and keybinding reference.
